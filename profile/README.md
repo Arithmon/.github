@@ -100,6 +100,14 @@ own negative results rather than burying them.
   divides by) and the in-framework-theorem rebate.
 - [**Atlas**](https://github.com/arithmon/atlas): the annotated map of adjacent
   work, one precise delta per entry, written so its author would sign it.
+- [**MATH-AI**](https://github.com/arithmon/math-ai): the one-command
+  verification artifact of *Failure-Driven Verification in Human-AI
+  Mathematics: An Explicit K3 Case Study*, accepted as a poster at MATH-AI 2026
+  (NeurIPS workshop, non-archival;
+  [10.5281/zenodo.23117970](https://doi.org/10.5281/zenodo.23117970)).
+- [**Prevol**](https://github.com/arithmon/prevol): audits the declarations a
+  computational result carries (provenance, pins, negative controls) and checks
+  that they still hold.
 
 ### Choose your path
 
@@ -127,9 +135,9 @@ Invited remote participant, "DANGER: Data, Numbers, and Geometry" workshop,
 Banff International Research Station, April 5 to 10, 2026.
 
 Contributor, since September 2026, to Observer Patch Holography (OPH), a
-neighbouring program led by Bernhard Mueller, and co-author of its technical
-paper: B. Mueller et al., *Finite Observer Consensus as a Reconstruction
-Principle* (2026), [PhilPapers MUEFOC](https://philpapers.org/rec/MUEFOC). The
+neighbouring program led by Bernhard Mueller, and co-author of its flagship
+paper: B. Mueller et al., *Observers Who Read Their Universe into Existence:
+Finite Consensus, an Executable Observer, and Standard Physics* (2026), [PhilPapers MUEFOC](https://philpapers.org/rec/MUEFOC). The
 two programs remain independent; where they meet is told in
 [*The Star Twin*](https://arithmon.substack.com/p/the-star-twin).
 
