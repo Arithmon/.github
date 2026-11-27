@@ -11,10 +11,13 @@ The name says the wager in three syllables: from *arithmos* (number) and *-on*
 (particle), the number as particle, the particle as number.
 
 **K₇**, formerly GIFT, is the founding framework: the first concrete, dated
-answer. A specific compact G₂-holonomy geometry, the manifold K₇, the (21, 77)
-topology, an E₈×E₈-motivated exceptional architecture, and from it a set of
-exact, parameter-free relations with a machine-checked formal core. An answer
-can be revised or refuted. The question remains.
+answer. It is a declared correspondence: the invariants of a posited compact
+G₂-holonomy seven-manifold K₇ with Betti numbers (21, 77), together with
+E₈×E₈, are assigned to 33 dimensionless parameters by closed forms. It is
+stated with its dictionary, with a register of everything that was set by
+choice, and with a decision rule; its arithmetic is machine-checked. It is a
+candidate, not a derivation, and no compact manifold with these Betti numbers
+is constructed yet. An answer can be revised or refuted. The question remains.
 
 ---
 
@@ -31,24 +34,35 @@ can be revised or refuted. The question remains.
 
 ### Where the founding framework stands
 
-- **0** free parameters
-- **33** exact relations to observables
-- **14** stated axioms (4 prediction-chain + 10 K3), **0** `sorry` in the Lean core
-- **Non-generic at set level** (about 10⁻⁶, assumption-free null model)
-- Numerical precision is reported as a secondary figure, not the headline.
+As of version 3.6 of the framework paper ([10.5281/zenodo.24584099](https://doi.org/10.5281/zenodo.24584099)):
+
+- **33** relations, none with a continuously adjustable parameter; what was set
+  by choice is listed in a residue register (R1 to R12)
+- Against the most recent data: **23** within 2σ, **2** in tension, **6** excluded
+  as exact equalities at more than 3σ and kept as proximities, 1 inside a PDG
+  range, 1 with a non-Gaussian profile
+- They are not 33 independent tests: three sectors are overdetermined, and
+  their relations disagree with one another as exact equalities
+- **14** stated axioms (4 literature imports + 10 K3 interval certificates),
+  **0** `sorry` in the Lean core; this certifies the arithmetic, not the physics
+- **Closeness is not distinctive**: in a preregistered look-elsewhere test, K₇
+  reaches 31 of the 33 targets, and 1 085 of 4 159 alternative Betti pairs
+  reach as many
 
 ### The bets, and where they stand
 
-Frozen and dated before the data that judges them, never revised after the fact.
+Each relation is stated as an exact equality and is rejected when its reference
+series excludes its value at 3σ. No tolerance is added afterwards.
 
-| Prediction | Status against the latest global fit |
+| Relation | Status against the latest global fit |
 |---|---|
-| δ_CP = 197°, window 182° to 212° | within about 1σ |
-| θ₂₃ in the upper octant (49.25°) | **in tension**: best fit 43.3°, lower octant |
-| Exactly three fermion generations | standing |
+| δ_CP = 197° (the phase 2π · 197/360) | within 1σ (NuFIT 6.1) |
+| sin²θ₂₃ = 6/11, upper octant | **in tension**: the fit prefers the lower octant; inside its 3σ range |
+| sin²θ₁₂ = 4/13 | within 1σ (NuFIT 6.1; JUNO's first result, 0.3092 ± 0.0087); JUNO's six-year precision is about four times tighter |
+| Three fermion generations | reproduced, not predicted; rejected by a fourth sequential generation |
 
-In 2025 the δ_CP best fit moved away and the prediction sat outside 1σ; in late
-2025 it moved back. The prediction did not move between those two entries, the
+In 2025 the δ_CP best fit moved away and the value sat outside 1σ; in late
+2025 it moved back. The value did not move between those two entries, the
 data did. Both verdicts are recorded, and so is the θ₂₃ one. The full scoreboard
 is in [Program](https://github.com/arithmon/program/blob/main/CONFRONTATIONS.md).
 
@@ -144,4 +158,4 @@ two programs remain independent; where they meet is told in
 ---
 
 <sub>K₇ (formerly GIFT) is the founding framework of the Arithmon program ·
-[arithmon.com](https://arithmon.com) · [contact@arithmon.com](mailto:contact@arithmon.com)</sub>
+[arithmon.com](https://arithmon.com) · [PhilPeople](https://philpeople.org/profiles/brieuc-de-la-fourniere) · [contact@arithmon.com](mailto:contact@arithmon.com)</sub>
