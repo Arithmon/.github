@@ -116,8 +116,8 @@ own negative results rather than burying them.
   work, one precise delta per entry, written so its author would sign it.
 - [**MATH-AI**](https://github.com/arithmon/math-ai): the one-command
   verification artifact of *Failure-Driven Verification in Human-AI
-  Mathematics: An Explicit K3 Case Study*, accepted as a poster at MATH-AI 2026
-  (NeurIPS workshop, non-archival;
+  Mathematics: An Explicit K3 Case Study*, accepted as a poster at
+  [MATH-AI 2026](https://neurips.cc/virtual/2026/loc/atlanta/workshop/137559) (NeurIPS workshop, Atlanta, non-archival;
   [10.5281/zenodo.23117970](https://doi.org/10.5281/zenodo.23117970)).
 - [**Prevol**](https://github.com/arithmon/prevol): audits the declarations a
   computational result carries (provenance, pins, negative controls) and checks
@@ -147,6 +147,10 @@ is the thing the program most needs and least controls.
 
 Invited remote participant, "DANGER: Data, Numbers, and Geometry" workshop,
 Banff International Research Station, April 5 to 10, 2026.
+
+Poster, *Failure-Driven Verification in Human-AI Mathematics: An Explicit K3 Case Study*,
+[MATH-AI: The 6th Workshop on Mathematical Reasoning and AI](https://neurips.cc/virtual/2026/loc/atlanta/workshop/137559),
+NeurIPS 2026, Atlanta, December 12, 2026 (non-archival).
 
 Contributor, since September 2026, to Observer Patch Holography (OPH), a
 neighbouring program led by Bernhard Mueller, and co-author of its flagship
