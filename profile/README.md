@@ -117,7 +117,7 @@ own negative results rather than burying them.
 - [**MATH-AI**](https://github.com/arithmon/math-ai): the one-command
   verification artifact of *Failure-Driven Verification in Human-AI
   Mathematics: An Explicit K3 Case Study*, accepted as a poster at
-  [MATH-AI 2026](https://neurips.cc/virtual/2026/loc/atlanta/workshop/137559) (NeurIPS workshop, Atlanta, non-archival;
+  [MATH-AI 2026](https://neurips.cc/virtual/2026/loc/atlanta/168465) (NeurIPS workshop, Atlanta, non-archival;
   [10.5281/zenodo.23117970](https://doi.org/10.5281/zenodo.23117970)).
 - [**Prevol**](https://github.com/arithmon/prevol): audits the declarations a
   computational result carries (provenance, pins, negative controls) and checks
@@ -149,7 +149,7 @@ Invited remote participant, "DANGER: Data, Numbers, and Geometry" workshop,
 Banff International Research Station, April 5 to 10, 2026.
 
 Poster, *Failure-Driven Verification in Human-AI Mathematics: An Explicit K3 Case Study*,
-[MATH-AI: The 6th Workshop on Mathematical Reasoning and AI](https://neurips.cc/virtual/2026/loc/atlanta/workshop/137559),
+[MATH-AI: The 6th Workshop on Mathematical Reasoning and AI](https://neurips.cc/virtual/2026/loc/atlanta/168465),
 NeurIPS 2026, Atlanta, December 12, 2026 (non-archival).
 
 Contributor, since September 2026, to Observer Patch Holography (OPH), a
